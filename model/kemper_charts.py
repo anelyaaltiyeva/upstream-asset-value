@@ -24,7 +24,7 @@ plt.rcParams.update({"font.family": "DejaVu Sans", "figure.facecolor": "white"})
 states = json.loads((ROOT / "data" / "us-states.json").read_text())["features"]
 fig = plt.figure(figsize=(7.4, 7.0), dpi=150)
 ax = fig.add_axes([0.0, 0.0, 1.0, 0.86])
-fig.text(0.04, 0.965, "From a 7 MW test rig to a 582 MW plant", fontsize=17, fontweight="bold", color=INK, va="top")
+fig.text(0.04, 0.965, "From a ~6\u20137 MW test unit to a 524 MW plant", fontsize=17, fontweight="bold", color=INK, va="top")
 fig.text(0.04, 0.915, "Kemper County Energy Facility and its backstory", fontsize=12.5, color=INK2, va="top")
 lon0, lon1, lat0, lat1 = -95.2, -80.0, 25.0, 35.4
 for f in states:
@@ -53,18 +53,19 @@ def label(xy, text, dx, dy, ha="left", bold=False, color=INK, size=12):
             fontweight="bold" if bold else "normal", zorder=6)
 
 label(pts["kemper"], "Kemper County plant", -0.35, 0.55, ha="right", bold=True)
-label(pts["kemper"], "582 MW \u00b7 built 2010\u201317", -0.35, 0.22, ha="right", color=INK2, size=11)
+label(pts["kemper"], "524 MW on syngas", -0.35, 0.22, ha="right", color=INK2, size=11)
+label(pts["kemper"], "(582 MW peak)", -0.35, -0.08, ha="right", color=INK2, size=11)
 label(pts["meridian"], "Meridian (~30 mi)", -0.22, -0.3, ha="right", size=10.5, color=INK2)
 label(pts["gulfport"], "Mississippi Power HQ,\nGulfport", 0.2, -0.45, size=10.5, color=INK2)
 label(pts["wilsonville"], "TRIG test plant", 0.25, 0.42, bold=True)
-label(pts["wilsonville"], "Wilsonville, AL \u00b7 ~7 MW", 0.25, 0.1, color=INK2, size=11)
+label(pts["wilsonville"], "Wilsonville, AL \u00b7 ~6\u20137 MW", 0.25, 0.1, color=INK2, size=11)
 label(pts["orlando"], "Original site (2006)", 0.0, -0.55, ha="right", bold=True)
 label(pts["orlando"], "Orlando, FL \u00b7 moved Dec 2008", 0.0, -0.88, ha="right", color=INK2, size=11)
 
 ax.add_patch(FancyArrowPatch(pts["wilsonville"], (pts["kemper"][0] + 0.18, pts["kemper"][1] + 0.05),
                              connectionstyle="arc3,rad=0.25", arrowstyle="-|>", mutation_scale=18,
                              color=BLUE, linewidth=2.2, zorder=4))
-ax.text(-87.75, 33.75, "80\u00d7 scale-up\nin one step", ha="center", fontsize=11.5, color=BLUE, fontweight="bold")
+ax.text(-87.75, 33.75, "~75\u201390\u00d7 scale-up\nin one step", ha="center", fontsize=11.5, color=BLUE, fontweight="bold")
 ax.add_patch(FancyArrowPatch(pts["orlando"], (pts["kemper"][0] + 0.25, pts["kemper"][1] - 0.15),
                              connectionstyle="arc3,rad=0.28", arrowstyle="-|>", mutation_scale=16,
                              color="#8c8577", linewidth=1.6, linestyle=(0, (4, 3)), zorder=4))
@@ -74,7 +75,7 @@ fig.savefig(CH / "08_kemper_map.png")
 plt.close(fig)
 
 # --------------------------------------------------------------- Cost & schedule
-cost = [(2006, 1.8), (2010, 2.4), (2013, 3.4), (2016, 6.6), (2017, 7.5)]
+cost = [("2010", 2.40), ("Mar 2014", 4.44), ("Sep 2015", 5.11), ("Jun 2017", 5.95)]
 # Successive target in-service dates reported publicly (decimal years)
 targets = [("Original target", 2014.37, "May 2014"), ("2013 slip", 2015.0, "into 2015"),
            ("Late 2015", 2016.25, "1st half 2016"), ("2016", 2016.83, "Oct 2016"),
@@ -82,13 +83,14 @@ targets = [("Original target", 2014.37, "May 2014"), ("2013 slip", 2015.0, "into
 fig, (a1, a2) = plt.subplots(1, 2, figsize=(12, 5.6), dpi=150, gridspec_kw={"width_ratios": [1, 1.15]})
 fig.subplots_adjust(left=0.06, right=0.97, top=0.78, bottom=0.14, wspace=0.28)
 fig.text(0.04, 0.95, "Kemper: the cost kept rising and the finish line kept moving", fontsize=19, fontweight="bold", color=INK, va="top")
-fig.text(0.04, 0.885, "Public cost estimates ($B) and successive target in-service dates; gasification suspended June 2017",
+fig.text(0.04, 0.885, "Cost estimates from Southern Company SEC filings, and successive target in-service dates; gasifier suspended June 2017",
          fontsize=12.5, color=INK2, va="top")
 yrs = [c[0] for c in cost]; vals = [c[1] for c in cost]
-a1.bar([str(y) for y in yrs], vals, color=["#8c8577"] * 4 + [ORANGE], width=0.6)
+a1.bar(yrs, vals, color=["#8c8577"] * 3 + [ORANGE], width=0.6)
+a1.text(-0.4, 7.9, "Total project incl. mine, CO\u2082 pipeline, AFUDC:\n\\$2.97B (2010) \u2192 \\$7.38B (Jun 2017)", fontsize=11, color=INK2, va="top")
 for i, v in enumerate(vals):
-    a1.text(i, v + 0.15, f"${v:.1f}B", ha="center", fontsize=12, color=INK)
-a1.set_title("Estimated total cost", loc="left", fontsize=13, color=INK, fontweight="bold")
+    a1.text(i, v + 0.15, f"${v:.2f}B", ha="center", fontsize=12, color=INK)
+a1.set_title("Plant subject to the cost cap ($B)", loc="left", fontsize=13, color=INK, fontweight="bold")
 a1.set_ylim(0, 8.6); a1.spines[["top", "right"]].set_visible(False)
 a1.yaxis.grid(True, color=GRID); a1.set_axisbelow(True); a1.tick_params(colors=INK2)
 for i, (lab, t, txt) in enumerate(targets):
@@ -102,7 +104,7 @@ a2.set_xlim(2012.3, 2017.9); a2.set_xticks([2013, 2014, 2015, 2016, 2017])
 a2.set_title("Target in-service date, as reported over time", loc="left", fontsize=13, color=INK, fontweight="bold")
 a2.spines[["top", "right", "left"]].set_visible(False); a2.tick_params(colors=INK2)
 a2.xaxis.grid(True, color=GRID); a2.set_axisbelow(True)
-fig.text(0.04, 0.03, "Sources: Weather.com/AP, Utility Dive, E&E News, MIT CCS database, POWER Magazine, Industrial Info Resources (2013\u20132017).",
+fig.text(0.04, 0.03, "Sources: Southern Company 10-Q filings (2014\u20132017); DOE/NETL; MIT CCS database; POWER Magazine; Industrial Info Resources.",
          fontsize=9.5, color=INK2)
 fig.savefig(CH / "09_kemper_cost_schedule.png")
 plt.close(fig)

@@ -69,7 +69,7 @@ Price is outside the asset manager's control, so it is best hedged or simply und
 
 ![Schedule risk](charts/05_schedule_risk.png)
 
-A one-year delay to first oil cuts NPV10 from $363M to **$180M (−50%)**. A delay plus a 10% CAPEX overrun leaves **$51M (−86%)**. After sanction, cost and schedule are the only levers left. Most teams track cost closely and schedule loosely, and this chart shows why that is the wrong way round. The same pattern explains real megaproject failures such as Mississippi Power's Kemper plant, where a compressed, deadline-driven schedule preceded a cost increase from $2.4B to $7.5B.
+A one-year delay to first oil cuts NPV10 from $363M to **$180M (−50%)**. A delay plus a 10% CAPEX overrun leaves **$51M (−86%)**. After sanction, cost and schedule are the only levers left. Most teams track cost closely and schedule loosely, and this chart shows why that is the wrong way round. The same pattern explains real megaproject failures such as Mississippi Power's Kemper plant, where a compressed, deadline-driven schedule preceded growth in the total cost estimate from $2.97B (2010) to $7.38B (2017).
 
 ## Exhibit 6: The uptime paradox
 
@@ -100,7 +100,7 @@ NPVs come from the model. Doability scores are my own judgement. Opportunities a
 
 ## Case study: Kemper County, the model's lessons in real life
 
-The model shows *why* thin-margin energy projects lose value. Mississippi Power's Kemper County plant shows the same thing happening to a real $7.5B project. This repo began as my post-mortem of Kemper for PM 340, Introduction to Project Management, taught by Professor Ronald Gerola at Golden Gate University. This section joins the two into one line of reasoning.
+The model shows *why* thin-margin energy projects lose value. Mississippi Power's Kemper County plant shows the same thing happening to a real project whose total cost estimate reached $7.38B. This repo began as my post-mortem of Kemper for PM 340, Introduction to Project Management, taught by Professor Ronald Gerola at Golden Gate University. This section joins the two into one line of reasoning.
 
 ![Kemper map](charts/08_kemper_map.png)
 
@@ -108,14 +108,16 @@ The model shows *why* thin-margin energy projects lose value. Mississippi Power'
 
 | Principle (asset-management lecture) | Evidence (this model) | Reality (Kemper County) |
 |---|---|---|
-| Free cash flow is a big number minus a big number | CAPEX −5% → NPV +17% (Ex. 4) | Cost cap agreed with only 10–15% of engineering done; cost went from $2.4B to $7.5B |
+| Free cash flow is a big number minus a big number | CAPEX −5% → NPV +17% (Ex. 4) | Cost cap agreed with only 10–15% of engineering done; the total project estimate rose from $2.97B (2010) to $7.38B (2017), and the plant under the cost cap from $2.40B to $5.95B |
 | "Schedule kills you" | First oil 1 year late → NPV −50%; plus a 10% overrun → −86% (Ex. 5) | Schedule compressed to meet a ~$133M tax-credit deadline; the target date moved five times before the coal side was suspended in June 2017 |
-| Use stage gates, even for small projects | Hard, first-of-a-kind projects belong in "mature or reshape" (Ex. 7) | The TRIG gasifier went from a ~7 MW test plant to 582 MW with no intermediate step |
-| NPV is point-forward, so check full-cycle | After sanction, point-forward NPV looks 8× better (Ex. 3) | Billions were sunk before the problems were faced; about $6B of gasification investment was written off |
+| Use stage gates, even for small projects | Hard, first-of-a-kind projects belong in "mature or reshape" (Ex. 7) | The TRIG gasifier went from a ~6–7 MW test unit to a 524 MW plant (syngas-only; 582 MW peak with natural-gas duct firing) with no intermediate step |
+| NPV is point-forward, so check full-cycle | After sanction, point-forward NPV looks 8× better (Ex. 3) | Billions were sunk before the problems were faced; Mississippi Power recorded $6.0B of cumulative pre-tax charges through September 2017 |
+
+**Read this correctly:** the middle column comes from a synthetic offshore oil field. It illustrates the mechanism; it is not an estimate of Kemper's value, which as a regulated coal plant had different revenues, financing and economics.
 
 **Takeaway:** each of Kemper's failures maps to a lever the model ranks as decisive: CAPEX certainty, schedule, and stage-gated scale-up. A 5% sensitivity and a stage-gate review at the 10–15% engineering point would have flagged the risk years before the write-off.
 
-Kemper sources: NRDC summary of the Mississippi PSC Prudency Evaluation Report (2017); Utility Dive (2017); E&E News (2013, 2015); POWER Magazine (2017); MIT CCS project database; Industrial Info Resources (2017); Weather.com/AP (2017); U.S. Department of Energy project page.
+Kemper sources: Southern Company / Mississippi Power Form 10-Q filings (2014–2017, SEC EDGAR); DOE/NETL project fact sheet; NRDC summary of the Mississippi PSC Prudency Evaluation Report (2017); Utility Dive (2017); E&E News (2013, 2015); POWER Magazine (2017); MIT CCS project database; Industrial Info Resources (2017); Weather.com/AP (2017); U.S. Department of Energy project page.
 
 ---
 

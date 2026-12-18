@@ -18,7 +18,7 @@ What the model showed:
 
 The 90-day playbook: agree the value metrics, run 5% sensitivities, protect the schedule, build the hopper, and leave operations to the operations team.
 
-I tested it against a real failure, Mississippi's $7.5B Kemper plant, which I analysed for my PM 340 class with Professor Ronald Gerola at Golden Gate University.
+I tested it against a real failure, Mississippi's Kemper plant (total estimate $2.97B → $7.38B), which I analysed for my PM 340 class with Professor Ronald Gerola at Golden Gate University.
 
 The model, charts and full write-up are on GitHub (synthetic data, MIT license). Fork it and test your own asset: github.com/anelyaaltiyeva/upstream-asset-value
 
