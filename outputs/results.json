@@ -1,0 +1,197 @@
+{
+  "undiscounted": {
+    "Revenue": 10163.2,
+    "CAPEX": 2000.0,
+    "OPEX": 3686.7,
+    "ABEX": 450.0,
+    "Tax": 1610.6,
+    "FCF": 2415.9
+  },
+  "phases": [
+    [
+      "Pre-production",
+      0,
+      3
+    ],
+    [
+      "Ramp-up",
+      4,
+      4
+    ],
+    [
+      "Plateau",
+      5,
+      10
+    ],
+    [
+      "Early decline",
+      11,
+      15
+    ],
+    [
+      "Late decline",
+      16,
+      20
+    ],
+    [
+      "Abandonment",
+      21,
+      22
+    ]
+  ],
+  "toucan": {
+    "sanction": 2.5,
+    "peak": 21.3,
+    "peak_year": 5,
+    "negative_from_year": 17,
+    "cop_year": 20,
+    "npv_at_sanction": 363,
+    "pf_npv_at_first_oil": 2938
+  },
+  "sensitivities": {
+    "base_npv": 363,
+    "rows": [
+      [
+        "Oil price +5%",
+        127,
+        34.9
+      ],
+      [
+        "CAPEX \u22125%",
+        63,
+        17.3
+      ],
+      [
+        "Production efficiency +5% (rel.)",
+        59,
+        16.2
+      ],
+      [
+        "Reserves +5%",
+        48,
+        13.1
+      ],
+      [
+        "OPEX \u22125%",
+        44,
+        12.2
+      ],
+      [
+        "Plateau 5% longer",
+        13,
+        3.6
+      ],
+      [
+        "ABEX \u22125%",
+        2,
+        0.5
+      ]
+    ]
+  },
+  "schedule": {
+    "late_1yr": 180,
+    "late_plus_overrun": 51
+  },
+  "uptime": {
+    "npv_85": 295,
+    "npv_90": 363,
+    "d_npv": 68,
+    "pct_pv_revenue": 1.7,
+    "pct_npv": 23.0,
+    "recovered_85": 145.1,
+    "recovered_90": 145.2
+  },
+  "opportunities": [
+    {
+      "name": "Infill well",
+      "category": "Subsurface",
+      "d_npv": 33.0,
+      "doability": 4.2,
+      "d_pvcapex": 44.0,
+      "pvpi": 0.8
+    },
+    {
+      "name": "Topsides debottleneck (+10% capacity)",
+      "category": "Facilities",
+      "d_npv": 57.2,
+      "doability": 3.4,
+      "d_pvcapex": 78.1,
+      "pvpi": 0.7
+    },
+    {
+      "name": "Uptime programme 90\u219293%",
+      "category": "Operations",
+      "d_npv": 21.8,
+      "doability": 4.5,
+      "d_pvcapex": 5.9,
+      "pvpi": 3.7
+    },
+    {
+      "name": "Vessel & logistics re-tender",
+      "category": "Commercial",
+      "d_npv": 51.8,
+      "doability": 4.0,
+      "d_pvcapex": 3.0,
+      "pvpi": 17.5
+    },
+    {
+      "name": "Nearby discovery tie-back",
+      "category": "Subsurface",
+      "d_npv": 49.6,
+      "doability": 2.6,
+      "d_pvcapex": 153.7,
+      "pvpi": 0.3
+    },
+    {
+      "name": "Polymer EOR, full field",
+      "category": "Subsurface",
+      "d_npv": -33.4,
+      "doability": 1.4,
+      "d_pvcapex": 136.7,
+      "pvpi": -0.2
+    },
+    {
+      "name": "Campaign decommissioning (ABEX \u221215%)",
+      "category": "Decommissioning",
+      "d_npv": 5.1,
+      "doability": 3.6,
+      "d_pvcapex": 0.0,
+      "pvpi": Infinity
+    },
+    {
+      "name": "Late-life gas lift",
+      "category": "Subsurface",
+      "d_npv": 12.9,
+      "doability": 3.8,
+      "d_pvcapex": 18.2,
+      "pvpi": 0.7
+    },
+    {
+      "name": "Power from shore",
+      "category": "Facilities",
+      "d_npv": -48.9,
+      "doability": 1.8,
+      "d_pvcapex": 161.5,
+      "pvpi": -0.3
+    },
+    {
+      "name": "Chemical & water-handling optimisation",
+      "category": "Operations",
+      "d_npv": 19.6,
+      "doability": 4.7,
+      "d_pvcapex": 2.4,
+      "pvpi": 8.3
+    }
+  ],
+  "headline": {
+    "npv10": 363,
+    "npv0": 2416,
+    "irr": 13.8,
+    "pvpi": 0.22,
+    "payback_year": 7.0,
+    "max_exposure": 2000,
+    "recovered_mmbbl": 145.2,
+    "cop_year": 20,
+    "pv_capex": 1644
+  }
+}
